@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Local Hero</title>
+    <link rel="stylesheet" href="test.css">
+    <link rel="stylesheet" href="test.js">
+    <link rel="stylesheet" href="about.html">
+    <link rel="stylesheet" href="impact.html">
+    <link rel="stylesheet" href="stories.html">
+    <link rel="stylesheet" href="resources.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kaushan+Script&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans+Mono:wght@100..900&family=Oswald:wght@200..700&family=Playwrite+MX+Guides&family=Share+Tech&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>My Local Hero</h1>
+        <div>
+          <button id="colorToggleBtn" onclick="toggleColor()">Dark Mode</button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#stories">Stories</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>             
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="card">
+            <h2>About My Hero</h2>
+            <p>Meet Jonstone Kamau, a selfless rapper who has transformed lives in our community through her dedication to youth empowerment and education through singing.</p>
+            <img src="assets/virusi1.jpeg" alt="johnstone kamau" class="hero-image">
+            <img src="assets/virusi2.jpeg" alt="johnstone kamau" class="hero-image">
+            <img src="assets/virusi3.jpeg" alt="johnstone kamau">
+            <img src="assets/virusi4.jpeg" alt="johnstone kamau">
+        </section>
+
+        <section id="impact" class="card">
+            <h2>Community Impact</h2>
+            <p>Johnstone Kamau has led over 30 projects, from school tutoring programs to food drives. Her kindness has inspired hundreds to volunteer and support each other.</p>
+        </section>
+
+        <section id="stories" class="card">
+            <h2>Personal Stories</h2>
+            <p>"Thanks to Kamau, my content now excels in school and has confidence." – A local rapper</p>
+            <p>"He gave me courage to make mu first album and believed in me." – Former school dropout</p>
+        </section>
+
+        <section id="resources" class="card">
+            <h2>Additional Resources</h2>
+            <ul>
+                <li><a href="https://www.youtube.com/watch?v=ExQAYx3sPUk">Watch Full Interview</a></li>
+                <li><a href="https://www.getyourguide.com/nairobi-l267/nairobi-volunteer-at-kcoop-children-s-centre-in-kibera-slum-t831786/">Join a Volunteer Program</a></li>
+                <li><a href="https://www.getyourguide.com/nairobi-l267/nairobi-volunteer-at-kcoop-children-s-centre-in-kibera-slum-t831786/">Register for Upcoming Events</a></li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Watch His Story</h2>
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                        title="Hero video" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section id="contact" class="card">
+            <h2>Leave a Message</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit" class="btn">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tribute to My Local Hero</p>
+    </footer>
+
+</body>
+</html>
